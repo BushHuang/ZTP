@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/signature_device_info_frag_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/include_bg"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/device_info_rv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_112"
+        android:layout_marginTop="@dimen/dp_58"
+        android:layout_marginRight="@dimen/dp_112"
+        app:layout_constraintTop_toBottomOf="@+id/signatureTitle"/>
+    <TextView
+        android:enabled="false"
+        android:textSize="@dimen/sp_22"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:id="@+id/submit_tv"
+        android:background="@drawable/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_56"
+        android:layout_marginLeft="@dimen/dp_112"
+        android:layout_marginRight="@dimen/dp_112"
+        android:layout_marginBottom="@dimen/dp_90"
+        android:text="@string/user_next"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+    <CheckBox
+        android:textSize="@dimen/sp_20"
+        android:textColor="@color/black_dark"
+        android:id="@+id/checkbox"
+        android:paddingLeft="@dimen/dp_12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_112"
+        android:layout_marginBottom="@dimen/dp_32"
+        android:checked="false"
+        android:button="@drawable/circle_small_blue"
+        android:text="@string/user_sure_tablet_is_ok"
+        android:layout_marginStart="@dimen/dp_112"
+        app:layout_constraintBottom_toTopOf="@+id/submit_tv"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

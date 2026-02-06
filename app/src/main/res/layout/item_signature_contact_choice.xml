@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/sp_20"
+    android:textColor="@color/text_color_contact_select"
+    android:gravity="center"
+    android:id="@+id/tvContact"
+    android:background="@drawable/bg_contact_select"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_40"
+    android:layout_marginLeft="@dimen/dp_13"
+    android:layout_marginTop="@dimen/dp_8"
+    android:layout_marginRight="@dimen/dp_13"
+    android:layout_marginBottom="@dimen/dp_8"/>

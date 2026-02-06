@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" app:startDestination="@+id/protocol_dest">
+    <fragment
+        android:label="@string/user_protocol"
+        android:name="com.xuehai.launcher.user.protocol.ProtocolListFragment"
+        android:id="@+id/protocol_dest">
+        <action
+            android:id="@+id/sign_action"
+            app:destination="@+id/protocol_sign_dest"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+    <fragment
+        android:label="@string/user_protocol"
+        android:name="com.xuehai.launcher.user.protocol.ProtocolSignFragment"
+        android:id="@+id/protocol_sign_dest"/>
+</navigation>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <corners android:radius="@dimen/dp_22"/>
+            <solid android:color="@color/taskrewardstu_3091f2_10"/>
+            <stroke
+                android:width="@dimen/dp_1"
+                android:color="@color/taskrewardstu_color_3091f2"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="@dimen/dp_22"/>
+            <solid android:color="@color/color_white"/>
+            <stroke
+                android:width="@dimen/dp_1"
+                android:color="@color/taskrewardstu_color_3091f2"/>
+        </shape>
+    </item>
+</selector>

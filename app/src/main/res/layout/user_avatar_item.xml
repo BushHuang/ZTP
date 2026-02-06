@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_122"
+    android:layout_height="@dimen/dp_122"
+    android:layout_margin="@dimen/dp_8">
+    <ImageView
+        android:id="@+id/userAvatarSelectedIv"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg_select_avatar"
+        android:contentDescription="@null"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/userAvatarIv"
+        android:layout_width="@dimen/dp_106"
+        android:layout_height="@dimen/dp_106"
+        android:src="@drawable/ic_circle_white"
+        android:scaleType="fitXY"
+        android:contentDescription="@null"/>
+    <TextView
+        android:textSize="@dimen/sp_40"
+        android:textColor="@color/eighty_percent_white"
+        android:gravity="center"
+        android:id="@+id/userAvatarTagIv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

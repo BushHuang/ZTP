@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:background="@color/white"
+        android:paddingLeft="@dimen/dp_25"
+        android:paddingRight="@dimen/dp_25"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_80">
+        <com.xuehai.launcher.common.widget.SegmentedGroup
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:id="@+id/segmentGroup"
+            android:background="@drawable/control_sub_tab_group_bg"
+            android:padding="@dimen/dp_1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_56"/>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@+id/flContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

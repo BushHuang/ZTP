@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="312310"
+    android:versionName="v3.123.10.20250218S"
+    android:compileSdkVersion="29"
+    android:compileSdkVersionCodename="10"
+    package="com.xh.zhitongyunstu"
+    platformBuildVersionCode="29"
+    platformBuildVersionName="10">
+    <uses-sdk
+        android:minSdkVersion="21"
+        android:targetSdkVersion="28"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.SET_PROCESS_LIMIT"/>
+    <uses-permission android:name="android.permission.READ_LOGS"/>
+    <uses-permission android:name="android.permission.CLEAR_APP_CACHE"/>
+    <uses-permission android:name="android.permission.SET_TIME_ZONE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="com.android.permission.GET_INSTALLED_APPS"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <queries>
+        <package android:name="com.xh.arespunc"/>
+        <package android:name="com.xh.ime"/>
+        <package android:name="com.xh.assist"/>
+        <package android:name="com.zhitongyun.wifimanager"/>
+        <package android:name="com.xuehai.settings"/>
+        <package android:name="com.xh.basicliteracy"/>
+        <package android:name="com.xuehai.launcher"/>
+        <package android:name="com.xuehai.response_launcher_teacher"/>
+        <package android:name="com.xh.browser"/>
+        <package android:name="com.xh.datacenter"/>
+        <package android:name="com.xh.acldstu"/>
+        <package android:name="com.xh.acldtch"/>
+        <package android:name="com.xh.feedback"/>
+        <package android:name="com.xh.taskrewardstu"/>
+        <package android:name="com.xh.taskrewardpar"/>
+        <package android:name="com.xuehai.response"/>
+        <package android:name="com.xh.areadunc"/>
+        <package android:name="com.xh.letterstu"/>
+        <package android:name="com.xh.letterpar"/>
+        <package android:name="com.xh.alstch"/>
+        <package android:name="com.xh.alsstu"/>
+        <package android:name="com.xh.aartunc"/>
+        <package android:name="com.xh.gqstu"/>
+        <package android:name="com.xh.fellowstu"/>
+        <package android:name="com.xuehai.examWeb"/>
+        <package android:name="com.xh.doquestion"/>
+        <package android:name="com.xh.dict"/>
+        <package android:name="com.xh.calendar"/>
+        <package android:name="com.xh.calculator"/>
+        <package android:name="com.xh.abrutch"/>
+        <package android:name="com.xh.abrustu"/>
+        <package android:name="com.xh.smartclassstu"/>
+        <package android:name="com.xh.asctch"/>
+        <package android:name="com.xh.ascstu"/>
+        <package android:name="com.fen.afmtch"/>
+        <package android:name="com.fen.afmstu"/>
+        <package android:name="com.xuehai.cwpmaker"/>
+        <package android:name="com.xuehai.xuehailauncher"/>
+        <package android:name="com.zhitongyun.oetteacher"/>
+        <package android:name="com.zhitongyun.oetStudent"/>
+        <package android:name="com.xh.smartclasstch"/>
+        <package android:name="com.xuehai.mockexam"/>
+        <package android:name="com.xh.smartclassroomtch"/>
+        <package android:name="com.xh.smartclassroomstu"/>
+        <package android:name="com.xh.correction"/>
+        <package android:name="com.xh.coursemaker"/>
+        <package android:name="com.xh.blackboard"/>
+        <package android:name="com.xh.responsebrowser"/>
+        <package android:name="com.xuehai.mistakescollection"/>
+        <package android:name="com.xuehai.homeworkreport"/>
+        <package android:name="com.xh.wronganswer"/>
+        <package android:name="com.fen.answertch"/>
+        <package android:name="com.fen.answerstu"/>
+        <package android:name="com.xuehai.assistant"/>
+        <package android:name="com.xuehai.cwpplayer"/>
+        <package android:name="cn.mdict"/>
+        <package android:name="com.zhitongyun.coursewarerecod"/>
+        <package android:name="com.zhitongyun.teahomewo"/>
+        <package android:name="com.xuehai.premiumcourses"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.SYSTEM_OVERLAY_WINDOW"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-feature
+        android:name="android.hardware.camera.front"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.screen.landscape"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <application
+        android:theme="@style/XHAppTheme"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.tinkerpatch.sdk.loader.TinkerPatchReflectApplication"
+        android:persistent="true"
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="true">
+        <activity
+            android:name="com.xuehai.launcher.EmptyActivity"
+            android:launchMode="singleInstance">
+            <intent-filter>
+                <action android:name="com.xh.zhitongyun.empty"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.iflytek.oauth.activity.AuthActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.debug.DebugActivity"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.config.ConfigActivity"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.config.NetworkLineActivity"/>
+        <activity
+            android:theme="@style/EntryTheme"
+            android:name="com.xuehai.launcher.plugin.EntryActivity"
+            android:taskAffinity="com.xuehai.launcher.entry"
+            android:configChanges="screenSize|orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="com.xh.zhitongyun.plugin.entry"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.debug.WebViewActivity"/>
+        <receiver android:name="com.xuehai.launcher.receiver.BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.xuehai.launcher.receiver.LauncherReceiver">
+            <intent-filter>
+                <action android:name="com.xuehai.service.box.force_check"/>
+                <action android:name="com.xuehai.service.box.auto_check"/>
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="com.xuehai.launcher.OPEN_SDK_VERSION"
+            android:value="1"/>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.xh.zhitongyunstu.fileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+        <meta-data
+            android:name="flutterProjectType"
+            android:value="module"/>
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2"/>
+        <activity
+            android:name="com.xuehai.launcher.WelcomeActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="com.xh.zhitongyun.launcher"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="xhzytpt"
+                    android:host="com.xh.zhitongyun"
+                    android:path="/zhitongyun"/>
+                <data android:host="*"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/CustomTheme.Light"
+            android:name="com.xuehai.launcher.home.HomeActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.advert.AdvertActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.network.NetworkAuthActivity"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name="com.xuehai.launcher.log.LogService"
+            android:process=":log"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.assist.RemoteAssistActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name="com.xuehai.launcher.assist.AssistService"
+            android:process=":assist"/>
+        <activity android:name="com.xuehai.launcher.application.applock.verifyuser.VerifyUserActivity"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.application.applock.unlock.AppLockPasswordActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity
+            android:theme="@style/fullScreen"
+            android:name="com.xuehai.launcher.application.applock.unlock.OutAppLockPasswordActivity"
+            android:taskAffinity="com.xh.unlock"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.xuehai.action.unlock"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.xuehai.launcher.application.applock.locklist.AppLockListActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.xuehai.launcher.application.applock.findpassword.VerifyFindPasswordAnswerActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.application.storage.AppStorageActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.xuehai.action.storage.clear"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.application.detail.AppDetailActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.xuehai.launcher.library.network.ui.impl.NetworkStatsActivity"
+            android:screenOrientation="portrait"/>
+        <service android:name="com.xuehai.launcher.application.storage.AppStorageService"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.ControlV2Activity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.ControlRuleAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.AppDetailActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.SchoolControlDetailActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.PersonAppControlDetailAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.SearchStudentAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.ControlModifyRecordAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.ControlActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.setting.ControlSettingActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.period.ControlAppPeriodActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.period.ControlAppPeriodSettingActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.conflict.ChoiceStudentActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.conflict.StudentControlDetailActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.PersonalAppControlTimeActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.CurfewTimeActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.StudentControlAppsAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.control.v2.ui.StudentBatchControlListAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/UserLoginTheme"
+            android:name="com.xuehai.launcher.user.login.LoginActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:name="com.xuehai.launcher.user.center.UserCenterActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.password.PasswordModifyByQuestionActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.password.PasswordModifyByPhoneActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.password.PasswordSetActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.center.AboutActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.signature.StudentSignatureActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.login.WeChatLoginBindInfoActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.device.DeviceInfoActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/Transparent"
+            android:name="com.xuehai.launcher.user.login.UserReminderActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.protocol.UserAgreementActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.protocol.ProtocolActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/Transparent"
+            android:name="com.xuehai.launcher.user.graduate.StudentGraduateActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.password.ModifyPasswordActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.ApplicationActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.ApplicationNewActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.PersonalApplicationHelpAct"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.EditPersonalApplicationAct"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.info.ReplenishMessageActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.security.question.SecurityQuestionActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.protocol.DirectionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.password.ForgotPasswordActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.GrowthRecordActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.bind.WeChatBindActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.lock.UserLockActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.xuehai.launcher.user.login.AgentActivity"
+            android:exported="true"
+            android:process=":openSdk"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="com.xh.zhitongyun.action.agent_login"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.login.ui.impl.OutLoginActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.xh.zhitongyun.action.out_login"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.center.qrcode.MyQrcodeActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.DayWordsHistoryActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.DayWordsFavoritesActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.user.countdown.CountDownActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.message.MessageDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.message.MessageActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.message.AppNotificationListActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.message.SelfNotificationListActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.xuehai.launcher.user.login.ui.impl.QrScannerActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name="com.xuehai.launcher.component.webview.TYWebViewActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name="com.xuehai.launcher.safe.SafeActivity"/>
+        <provider
+            android:name="com.xuehai.launcher.component.provider.MyContentProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.xh.zhitongyun.provider"/>
+        <activity
+            android:theme="@style/XHAppTheme"
+            android:name="com.xuehai.launcher.developer.DeveloperActivity"
+            android:launchMode="singleTask"/>
+        <meta-data
+            android:name="com.xuehai.service.glidemodule.XHGlideModule"
+            android:value="GlideModule"/>
+        <service android:name="com.xuehai.launcher.common.service.LauncherService"/>
+        <service
+            android:name="com.xuehai.launcher.common.download.DownloadService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.operate.OperateTaskRewardActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.operate.EditTaskRewardAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.usertask.ui.UserTaskActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.usertask.ui.StandardTaskLibActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.webview.WebViewActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.stopwatch.StopwatchActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.focus.FocusActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.clock.ClockFullActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.focus.FocusEndActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/TaskRewardStu.Dialog.Activity"
+            android:name="com.xh.module.taskrewardstu.modules.focus.StopDialog"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.notification.NotificationListActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.webview.DailyRecommendDetailAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.webview.DailyRecommendLinkDetailAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"
+            android:hardwareAccelerated="true"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.webview.TreasureAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.taskwards.TranscriptsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.plan.ui.MyStudyPlanAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.webview.StudyPlanWebAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.test.TestPlanAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:theme="@style/TaskRewardStu.Theme.Flutter"
+            android:name="com.xh.module.taskrewardstu.flutter.ui.FlutterPlanAct"
+            android:configChanges="fontScale|layoutDirection|density|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|locale"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="true"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.quality.ui.QualityTaskEditIAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.camera.GLSurfaceCameraActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.photo.ImagePreviewActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"/>
+        <activity
+            android:name="com.xh.module.taskrewardstu.modules.taskwards.TaskDetailAct"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|uiMode|orientation"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <service android:name="com.xuehai.service.control.SyncService"/>
+        <provider
+            android:name="com.xuehai.service.InitContentProvider"
+            android:exported="false"
+            android:multiprocess="true"
+            android:authorities="com.xh.zhitongyunstu.initControl.provider"/>
+        <service android:name="com.xh.xhcore.common.service.LogcatService"/>
+        <service
+            android:name="com.xh.xhcore.common.hotfix.tinker.service.SampleResultService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            android:label="@string/xhcore_apm"
+            android:name="com.xh.xhcore.common.matrix.issue.IssuesListActivity"
+            android:taskAffinity="xhcore.apm.com.xh.zhitongyunstu"
+            android:launchMode="singleTask"/>
+        <service
+            android:name="com.kwai.koom.javaoom.analysis.HeapAnalyzeService"
+            android:process=":heap_analysis"/>
+        <activity android:name="com.kwai.koom.javaoom.test.leaked.ActivityLeakMaker.LeakedActivity"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <activity
+            android:name="com.xh.lib.camera.GLSurfaceCameraActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:name="com.xh.lib.camera.PhotoCropAct"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.xuehai.open.XHReturnActivity"
+            android:exported="true"/>
+        <provider
+            android:name="com.xuehai.open.InitProvider"
+            android:exported="false"
+            android:multiprocess="true"
+            android:authorities="com.xh.zhitongyunstu.open.init.provider"/>
+        <service
+            android:name="com.xuehai.message.sdk.PushService"
+            android:permission="android.permission.WRITE_EXTERNAL_STORAGE">
+            <intent-filter>
+                <action android:name="com.xuehai.message.sdk.PushService"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/zxing_CaptureTheme"
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:clearTaskOnLaunch="true"
+            android:stateNotNeeded="true"
+            android:screenOrientation="sensorLandscape"
+            android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider
+            android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"
+            android:exported="false"
+            android:multiprocess="true"
+            android:authorities="com.xh.zhitongyunstu.lifecycle-process"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <service
+            android:name="com.tencent.tinker.lib.service.TinkerPatchForeService"
+            android:enabled="true"
+            android:exported="false"
+            android:process=":patch"/>
+        <service
+            android:name="com.tencent.tinker.lib.service.TinkerPatchService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"
+            android:process=":patch"/>
+        <service
+            android:name="com.tencent.tinker.lib.service.TinkerPatchService.InnerService"
+            android:exported="false"
+            android:process=":patch"/>
+        <service
+            android:name="com.tencent.tinker.lib.service.DefaultTinkerResultService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_00"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_01"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_02"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_03"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_04"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_05"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_06"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_07"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_08"/>
+        <activity android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_09"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_00_T"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_01_T"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.STDStub_02_T"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_00"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_01"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_02"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_03"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_04"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_05"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_06"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_07"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_08"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_09"
+            android:launchMode="singleTop"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_00_T"
+            android:launchMode="singleTop"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_01_T"
+            android:launchMode="singleTop"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTStub_02_T"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_00"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_01"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_02"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_03"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_04"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_05"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_06"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_07"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_08"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_09"
+            android:launchMode="singleTask"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_00_T"
+            android:launchMode="singleTask"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_01_T"
+            android:launchMode="singleTask"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SGTKStub_02_T"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_00"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_01"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_02"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_03"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_04"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_05"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_06"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_07"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_08"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_09"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_00_T"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_01_T"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.tencent.tinker.loader.hotplug.ActivityStubs.SIStub_02_T"
+            android:launchMode="singleInstance"/>
+        <meta-data
+            android:name="tinker_version"
+            android:value="1.9.14.7"/>
+        <provider
+            android:name="com.analysys.database.AnsContentProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.xh.zhitongyunstu.AnsContentProvider"/>
+        <meta-data
+            android:name="TINKER_PATCH_APPLICATION"
+            android:value="com.xuehai.launcher.App"/>
+        <meta-data
+            android:name="TINKER_PATCH_APP_KEY"
+            android:value="tinker_patch_CA106004"/>
+        <meta-data
+            android:name="TINKER_PATCH_APP_VERSION"
+            android:value="tinker_patch_v3.123.10.20250218S_312310"/>
+        <meta-data
+            android:name="TINKER_ID"
+            android:value="tinker_id_v3.123.10.20250218S_312310"/>
+    </application>
+</manifest>

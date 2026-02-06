@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="black_dark">#333333</drawable>
+    <drawable name="black_dark_press">#494949</drawable>
+    <drawable name="dark_blue">#0b618c</drawable>
+    <drawable name="drawable_2382F8">@color/select_text</drawable>
+    <drawable name="drawable_E06060">#e06060</drawable>
+    <drawable name="drawable_f0f0f0">#f0f0f0</drawable>
+    <drawable name="drawable_white">@color/white</drawable>
+    <drawable name="half_transparent">#80000000</drawable>
+    <drawable name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</drawable>
+    <drawable name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</drawable>
+    <drawable name="notification_template_icon_bg">#3333b5e5</drawable>
+    <drawable name="notification_template_icon_low_bg">#0cffffff</drawable>
+    <drawable name="transparent">@color/transparent</drawable>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/bg_select_blue_gray_radius_4"
+    android:paddingLeft="@dimen/dp_24"
+    android:paddingRight="@dimen/dp_24"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dp_16"
+    android:layout_marginBottom="@dimen/dp_16">
+    <TextView
+        android:textSize="@dimen/sp_24"
+        android:textColor="@color/black_dark"
+        android:textColorHint="#cccccc"
+        android:gravity="center_vertical"
+        android:id="@+id/securityQuestionContentTv"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_64"
+        android:drawableRight="@mipmap/fold_small_btn"
+        android:drawableEnd="@mipmap/unfold_small_btn"/>
+    <View
+        android:background="@color/split_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"/>
+    <EditText
+        android:theme="@style/MyEditText"
+        android:textSize="@dimen/sp_24"
+        android:textColor="@color/black_dark"
+        android:textColorHint="#cccccc"
+        android:id="@+id/securityAnswerContentEt"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_64"
+        android:inputType="text"
+        android:textCursorDrawable="@drawable/cursor_dark_blue"/>
+</LinearLayout>

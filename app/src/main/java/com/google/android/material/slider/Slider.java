@@ -1,0 +1,348 @@
+package com.google.android.material.slider;
+
+import android.content.Context;
+import android.content.res.ColorStateList;
+import android.content.res.TypedArray;
+import android.util.AttributeSet;
+import android.view.KeyEvent;
+import android.view.MotionEvent;
+import com.google.android.material.R;
+import java.lang.reflect.InvocationTargetException;
+
+public class Slider extends BaseSlider<Slider, OnChangeListener, OnSliderTouchListener> {
+
+    public interface OnChangeListener extends BaseOnChangeListener<Slider> {
+    }
+
+    public interface OnSliderTouchListener extends BaseOnSliderTouchListener<Slider> {
+    }
+
+    public Slider(Context context) {
+        this(context, null);
+    }
+
+    public Slider(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, R.attr.sliderStyle);
+    }
+
+    public Slider(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, new int[]{16842788});
+        if (typedArrayObtainStyledAttributes.hasValue(0)) {
+            setValue(typedArrayObtainStyledAttributes.getFloat(0, 0.0f));
+        }
+        typedArrayObtainStyledAttributes.recycle();
+    }
+
+    @Override
+    public void clearOnChangeListeners() {
+        super.clearOnChangeListeners();
+    }
+
+    @Override
+    public void clearOnSliderTouchListeners() {
+        super.clearOnSliderTouchListeners();
+    }
+
+    @Override
+    public boolean dispatchHoverEvent(MotionEvent motionEvent) {
+        return super.dispatchHoverEvent(motionEvent);
+    }
+
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        return super.dispatchKeyEvent(keyEvent);
+    }
+
+    @Override
+    public CharSequence getAccessibilityClassName() {
+        return super.getAccessibilityClassName();
+    }
+
+    @Override
+    public int getActiveThumbIndex() {
+        return super.getActiveThumbIndex();
+    }
+
+    @Override
+    public int getFocusedThumbIndex() {
+        return super.getFocusedThumbIndex();
+    }
+
+    @Override
+    public int getHaloRadius() {
+        return super.getHaloRadius();
+    }
+
+    @Override
+    public ColorStateList getHaloTintList() {
+        return super.getHaloTintList();
+    }
+
+    @Override
+    public int getLabelBehavior() {
+        return super.getLabelBehavior();
+    }
+
+    @Override
+    public float getStepSize() {
+        return super.getStepSize();
+    }
+
+    @Override
+    public float getThumbElevation() {
+        return super.getThumbElevation();
+    }
+
+    @Override
+    public int getThumbRadius() {
+        return super.getThumbRadius();
+    }
+
+    @Override
+    public ColorStateList getThumbStrokeColor() {
+        return super.getThumbStrokeColor();
+    }
+
+    @Override
+    public float getThumbStrokeWidth() {
+        return super.getThumbStrokeWidth();
+    }
+
+    @Override
+    public ColorStateList getThumbTintList() {
+        return super.getThumbTintList();
+    }
+
+    @Override
+    public ColorStateList getTickActiveTintList() {
+        return super.getTickActiveTintList();
+    }
+
+    @Override
+    public ColorStateList getTickInactiveTintList() {
+        return super.getTickInactiveTintList();
+    }
+
+    @Override
+    public ColorStateList getTickTintList() {
+        return super.getTickTintList();
+    }
+
+    @Override
+    public ColorStateList getTrackActiveTintList() {
+        return super.getTrackActiveTintList();
+    }
+
+    @Override
+    public int getTrackHeight() {
+        return super.getTrackHeight();
+    }
+
+    @Override
+    public ColorStateList getTrackInactiveTintList() {
+        return super.getTrackInactiveTintList();
+    }
+
+    @Override
+    public int getTrackSidePadding() {
+        return super.getTrackSidePadding();
+    }
+
+    @Override
+    public ColorStateList getTrackTintList() {
+        return super.getTrackTintList();
+    }
+
+    @Override
+    public int getTrackWidth() {
+        return super.getTrackWidth();
+    }
+
+    public float getValue() {
+        return getValues().get(0).floatValue();
+    }
+
+    @Override
+    public float getValueFrom() {
+        return super.getValueFrom();
+    }
+
+    @Override
+    public float getValueTo() {
+        return super.getValueTo();
+    }
+
+    @Override
+    public boolean hasLabelFormatter() {
+        return super.hasLabelFormatter();
+    }
+
+    @Override
+    public boolean isTickVisible() {
+        return super.isTickVisible();
+    }
+
+    @Override
+    public boolean onKeyDown(int i, KeyEvent keyEvent) {
+        return super.onKeyDown(i, keyEvent);
+    }
+
+    @Override
+    public boolean onKeyUp(int i, KeyEvent keyEvent) {
+        return super.onKeyUp(i, keyEvent);
+    }
+
+    @Override
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        return super.onTouchEvent(motionEvent);
+    }
+
+    @Override
+    protected boolean pickActiveThumb() {
+        if (getActiveThumbIndex() != -1) {
+            return true;
+        }
+        setActiveThumbIndex(0);
+        return true;
+    }
+
+    @Override
+    public void setEnabled(boolean z) {
+        super.setEnabled(z);
+    }
+
+    @Override
+    public void setFocusedThumbIndex(int i) {
+        super.setFocusedThumbIndex(i);
+    }
+
+    @Override
+    public void setHaloRadius(int i) throws IllegalAccessException, IllegalArgumentException, InvocationTargetException {
+        super.setHaloRadius(i);
+    }
+
+    @Override
+    public void setHaloRadiusResource(int i) throws IllegalAccessException, IllegalArgumentException, InvocationTargetException {
+        super.setHaloRadiusResource(i);
+    }
+
+    @Override
+    public void setHaloTintList(ColorStateList colorStateList) {
+        super.setHaloTintList(colorStateList);
+    }
+
+    @Override
+    public void setLabelBehavior(int i) {
+        super.setLabelBehavior(i);
+    }
+
+    @Override
+    public void setLabelFormatter(LabelFormatter labelFormatter) {
+        super.setLabelFormatter(labelFormatter);
+    }
+
+    @Override
+    public void setStepSize(float f) {
+        super.setStepSize(f);
+    }
+
+    @Override
+    public void setThumbElevation(float f) {
+        super.setThumbElevation(f);
+    }
+
+    @Override
+    public void setThumbElevationResource(int i) {
+        super.setThumbElevationResource(i);
+    }
+
+    @Override
+    public void setThumbRadius(int i) {
+        super.setThumbRadius(i);
+    }
+
+    @Override
+    public void setThumbRadiusResource(int i) {
+        super.setThumbRadiusResource(i);
+    }
+
+    @Override
+    public void setThumbStrokeColor(ColorStateList colorStateList) {
+        super.setThumbStrokeColor(colorStateList);
+    }
+
+    @Override
+    public void setThumbStrokeColorResource(int i) {
+        super.setThumbStrokeColorResource(i);
+    }
+
+    @Override
+    public void setThumbStrokeWidth(float f) {
+        super.setThumbStrokeWidth(f);
+    }
+
+    @Override
+    public void setThumbStrokeWidthResource(int i) {
+        super.setThumbStrokeWidthResource(i);
+    }
+
+    @Override
+    public void setThumbTintList(ColorStateList colorStateList) {
+        super.setThumbTintList(colorStateList);
+    }
+
+    @Override
+    public void setTickActiveTintList(ColorStateList colorStateList) {
+        super.setTickActiveTintList(colorStateList);
+    }
+
+    @Override
+    public void setTickInactiveTintList(ColorStateList colorStateList) {
+        super.setTickInactiveTintList(colorStateList);
+    }
+
+    @Override
+    public void setTickTintList(ColorStateList colorStateList) {
+        super.setTickTintList(colorStateList);
+    }
+
+    @Override
+    public void setTickVisible(boolean z) {
+        super.setTickVisible(z);
+    }
+
+    @Override
+    public void setTrackActiveTintList(ColorStateList colorStateList) {
+        super.setTrackActiveTintList(colorStateList);
+    }
+
+    @Override
+    public void setTrackHeight(int i) {
+        super.setTrackHeight(i);
+    }
+
+    @Override
+    public void setTrackInactiveTintList(ColorStateList colorStateList) {
+        super.setTrackInactiveTintList(colorStateList);
+    }
+
+    @Override
+    public void setTrackTintList(ColorStateList colorStateList) {
+        super.setTrackTintList(colorStateList);
+    }
+
+    public void setValue(float f) {
+        setValues(Float.valueOf(f));
+    }
+
+    @Override
+    public void setValueFrom(float f) {
+        super.setValueFrom(f);
+    }
+
+    @Override
+    public void setValueTo(float f) {
+        super.setValueTo(f);
+    }
+}

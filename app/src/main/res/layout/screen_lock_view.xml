@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@mipmap/bg_eyes"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/bg_element"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+    <ImageView
+        android:id="@+id/screenLockClockIv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/_dp_30"
+        android:layout_marginBottom="@dimen/dp_128"
+        android:src="@mipmap/bg_clock"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="@dimen/_dp_30"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+    <TextView
+        android:textSize="@dimen/sp_40"
+        android:textColor="#1d2b3a"
+        android:gravity="center"
+        android:id="@+id/screenLockClockTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/screenLockClockIv"
+        app:layout_constraintLeft_toLeftOf="@+id/screenLockClockIv"
+        app:layout_constraintRight_toRightOf="@+id/screenLockClockIv"
+        app:layout_constraintTop_toTopOf="@+id/screenLockClockIv"
+        style="@style/Text"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/bg_curtain"
+        android:scaleType="centerCrop"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

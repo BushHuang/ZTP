@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/signature_act_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        app:navigationIcon="@drawable/nav_back_grey_selector"
+        style="@style/Toolbar.Light">
+        <TextView
+            android:id="@+id/signature_title"
+            android:text="@string/user_device_signature"
+            style="@style/toolbar_title"/>
+        <TextView
+            android:textSize="20sp"
+            android:textColor="@color/black_dark"
+            android:layout_gravity="right"
+            android:id="@+id/signature_ignore_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="24dp"
+            android:text="@string/user_tomorrow_sign"
+            style="@style/Text"/>
+    </androidx.appcompat.widget.Toolbar>
+    <androidx.fragment.app.FragmentContainerView
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:id="@+id/nav_host"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:defaultNavHost="true"/>
+</LinearLayout>

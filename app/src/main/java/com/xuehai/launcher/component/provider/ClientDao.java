@@ -1,0 +1,96 @@
+package com.xuehai.launcher.component.provider;
+
+import android.content.ContentValues;
+import android.database.Cursor;
+import android.database.MatrixCursor;
+import android.database.SQLException;
+import android.database.sqlite.SQLiteDatabase;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.CancellationSignal;
+import com.xuehai.launcher.common.config.ClientConfig;
+
+public class ClientDao extends BaseDao {
+    public static final String CLIENT_TYPE = "clientType";
+    private static final String[] COLUMN_NAMES = {"packageName", "versionCode", "versionName", "clientType"};
+    private static final String PACKAGE_NAME = "packageName";
+    private static final String VERSION_CODE = "versionCode";
+    private static final String VERSION_NAME = "versionName";
+
+    public ClientDao(SQLiteDatabase sQLiteDatabase) {
+        super(sQLiteDatabase);
+    }
+
+    @Override
+    public void createTable() {
+    }
+
+    @Override
+    public int delete(String str, String[] strArr) {
+        return super.delete(str, strArr);
+    }
+
+    @Override
+    public void deleteAll() throws SQLException {
+        super.deleteAll();
+    }
+
+    @Override
+    public void dropTable() {
+    }
+
+    @Override
+    public void execSQL(String str) throws SQLException {
+        super.execSQL(str);
+    }
+
+    @Override
+    public String format(String str, Object[] objArr) {
+        return super.format(str, objArr);
+    }
+
+    @Override
+    protected String getTableName() {
+        return "client";
+    }
+
+    @Override
+    public long insert(ContentValues contentValues) {
+        return super.insert(contentValues);
+    }
+
+    @Override
+    public Cursor query(Uri uri, String[] strArr, Bundle bundle, CancellationSignal cancellationSignal) {
+        return super.query(uri, strArr, bundle, cancellationSignal);
+    }
+
+    @Override
+    public Cursor query(Uri uri, String[] strArr, String str, String[] strArr2, String str2, String str3, String str4) {
+        if (Build.VERSION.SDK_INT < 19) {
+            return null;
+        }
+        MatrixCursor matrixCursor = new MatrixCursor(COLUMN_NAMES);
+        matrixCursor.newRow().add("packageName", ClientConfig.INSTANCE.getPackageName()).add("versionName", ClientConfig.INSTANCE.getAppVersion()).add("versionCode", Integer.valueOf(ClientConfig.INSTANCE.getAppVersionCode())).add("clientType", ClientConfig.INSTANCE.getClientType());
+        return matrixCursor;
+    }
+
+    @Override
+    public Cursor rawQuery(String str, String[] strArr) {
+        return super.rawQuery(str, strArr);
+    }
+
+    @Override
+    public int update(ContentValues contentValues, String str, String[] strArr) {
+        return super.update(contentValues, str, strArr);
+    }
+
+    @Override
+    public void updateColumn(String str, String str2) {
+        super.updateColumn(str, str2);
+    }
+
+    @Override
+    public void updateTable() {
+    }
+}

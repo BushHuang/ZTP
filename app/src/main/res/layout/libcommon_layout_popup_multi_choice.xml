@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xh.response.libcommon.widget.TopRadiusLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="bottom"
+    android:orientation="vertical"
+    android:background="@color/color_white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:topRadius="@dimen/dp_12">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"/>
+    <View
+        android:background="#f5f5f5"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_8"/>
+    <TextView
+        android:textSize="@dimen/sp_18"
+        android:textColor="@color/color_black"
+        android:gravity="center"
+        android:id="@+id/tv_cancel"
+        android:background="@drawable/libcommon_ripple_bg_popup_choice_item"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_56"
+        android:text="取消"/>
+</com.xh.response.libcommon.widget.TopRadiusLinearLayout>

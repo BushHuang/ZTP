@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/sp_20"
+    android:textColor="#ff0b618c"
+    android:gravity="center_vertical"
+    android:background="@color/background_grey"
+    android:paddingLeft="@dimen/dp_24"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_60"
+    android:text="@string/forbid_time_area_details"
+    android:paddingStart="@dimen/dp_24"/>

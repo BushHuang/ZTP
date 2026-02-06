@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/taskrewardstu_bg_white_top_corner16"
+    android:layout_width="match_parent"
+    android:layout_height="80dp">
+    <com.xh.module.taskrewardstu.modules.message.view.InputTypeEditText
+        android:textSize="@dimen/sp_22"
+        android:textColor="@color/taskrewardstu_000000_80"
+        android:textColorHint="@color/taskrewardstu_000000_30"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:layout_gravity="bottom"
+        android:id="@+id/etInput"
+        android:background="@null"
+        android:paddingLeft="24dp"
+        android:paddingTop="24dp"
+        android:paddingRight="24dp"
+        android:paddingBottom="24dp"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="输入你想说的话"
+        android:singleLine="true"
+        android:maxLength="100"
+        android:textCursorDrawable="@drawable/taskrewardstu_input_cursor"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/tvSend"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="22sp"
+        android:textColor="@color/taskrewardstu_color_3091f2"
+        android:gravity="center"
+        android:id="@+id/tvSend"
+        android:layout_width="80dp"
+        android:layout_height="match_parent"
+        android:text="发送"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

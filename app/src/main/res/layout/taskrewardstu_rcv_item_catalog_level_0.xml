@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_66">
+    <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+        android:textSize="@dimen/sp_22"
+        android:textColor="@color/taskrewardstu_000000_80"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@+id/tv_l0_name"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp_32"
+        android:singleLine="true"
+        android:layout_weight="1"
+        app:typefaceMode="sans_medium"/>
+    <ImageView
+        android:id="@+id/iv_l0_select"
+        android:padding="@dimen/dp_16"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp_4"
+        android:layout_marginRight="9dp"
+        android:src="@drawable/taskrewardstu_bg_select_catalog"
+        android:adjustViewBounds="true"/>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:id="@+id/controlMoreStuListTv"
+        android:background="@drawable/bg_radius_black_top"
+        android:text="@string/control_stu_list"
+        style="@style/Control.More.Text"/>
+    <View
+        android:background="#494949"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"/>
+    <TextView
+        android:id="@+id/controlMoreSettingTv"
+        android:background="@drawable/bg_radius_black_bottom"
+        android:text="@string/control_more_setting"
+        style="@style/Control.More.Text"/>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shadow"
+    android:background="@drawable/taskrewardstu_bg_33_corner8"
+    android:layout_width="@dimen/dp_128"
+    android:layout_height="@dimen/dp_192"
+    android:layout_below="@+id/up_arrow">
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/rv_pv_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"/>
+</FrameLayout>

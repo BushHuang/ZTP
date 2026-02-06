@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:background="@drawable/taskrewardstu_stroke_1_20_10000000"
+        android:layout_width="@dimen/dp_112"
+        android:layout_height="@dimen/dp_40">
+        <ImageView
+            android:textSize="@dimen/dp_26"
+            android:gravity="center"
+            android:id="@+id/tv_reduce"
+            android:padding="@dimen/dp_12"
+            android:layout_width="@dimen/dp_40"
+            android:layout_height="@dimen/dp_40"
+            android:src="@drawable/taskrewardstu_ic_general_minus"/>
+        <EditText
+            android:textSize="@dimen/sp_20"
+            android:textColor="@color/taskrewardstu_000000_80"
+            android:gravity="center"
+            android:id="@+id/tv_num"
+            android:background="@null"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="5"
+            android:layout_weight="1"
+            android:inputType="number"
+            android:textCursorDrawable="@drawable/taskrewardstu_input_cursor"/>
+        <ImageView
+            android:gravity="center"
+            android:id="@+id/tv_add"
+            android:padding="@dimen/dp_12"
+            android:layout_width="@dimen/dp_40"
+            android:layout_height="@dimen/dp_40"
+            android:src="@drawable/taskrewardstu_ic_general_plus"/>
+    </LinearLayout>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/taskrewardstu_ic_general_star_parents_middle"
+        android:layout_marginStart="@dimen/dp_12"/>
+</LinearLayout>

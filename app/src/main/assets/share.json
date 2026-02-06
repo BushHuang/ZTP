@@ -1,0 +1,10 @@
+{
+  "action": "com.xh.zhitongyun.plugin.entry",
+  "scenes": [
+    {
+      "identifier": "all",
+      "name": "分享",
+      "icon": ""
+    }
+  ]
+}

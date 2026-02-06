@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:drawable="@mipmap/taskrewardstu_ic_general_star_done"/>
+    <item android:drawable="@mipmap/taskrewardstu_ic_general_star_parents_middle"/>
+</selector>

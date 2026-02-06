@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/taskrewardstu_bg_white_top_corner16"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_86">
+        <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+            android:textSize="@dimen/sp_26"
+            android:textColor="@color/taskrewardstu_000000_80"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_38"
+            android:text="选择常用任务"
+            android:layout_centerInParent="true"
+            app:typefaceMode="sans_medium"/>
+        <ImageView
+            android:id="@+id/ivTaskManager"
+            android:padding="@dimen/dp_12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_12"
+            android:src="@mipmap/taskrewardstu_ic_chanyong_set"
+            android:adjustViewBounds="true"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/dp_12"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <com.xh.response.libcommon.widget.SizeFrameLayout
+        android:id="@+id/sizeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycle_view_task"
+            android:paddingBottom="@dimen/dp_24"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp_6"
+            android:overScrollMode="never"/>
+    </com.xh.response.libcommon.widget.SizeFrameLayout>
+</LinearLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_90"
+    android:layout_height="@dimen/dp_90">
+    <ImageView
+        android:id="@+id/iv_add"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/dp_4"
+        android:layout_marginRight="@dimen/dp_4"
+        android:src="@mipmap/taskrewardstu_photo_add"/>
+    <FrameLayout
+        android:id="@+id/v_photo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/dp_4"
+        android:layout_marginRight="@dimen/dp_4">
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardCornerRadius="@dimen/dp_8"
+            app:cardElevation="0dp">
+            <ImageView
+                android:id="@+id/iv_photo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"/>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+    <ImageView
+        android:layout_gravity="right"
+        android:id="@+id/iv_del"
+        android:visibility="visible"
+        android:layout_width="@dimen/dp_18"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/taskrewardstu_photo_del"
+        android:adjustViewBounds="true"/>
+</FrameLayout>

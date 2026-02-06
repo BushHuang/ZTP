@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@mipmap/bg_desktop_dark"/>
+    <item>
+        <bitmap
+            android:gravity="top|right"
+            android:src="@mipmap/bg_desktop_moon"/>
+    </item>
+</layer-list>

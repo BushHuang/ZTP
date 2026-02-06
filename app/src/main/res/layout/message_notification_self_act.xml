@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/split_line"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/messageNotificationSelfToolbar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Toolbar.Light">
+        <TextView
+            android:textSize="@dimen/head_center_title_size"
+            android:id="@+id/messageNotificationSelfTitleTv"
+            style="@style/toolbar_title"/>
+        <TextView
+            android:textSize="@dimen/sp_20"
+            android:textColor="@color/black_dark"
+            android:layout_gravity="center"
+            android:id="@+id/messageNotificationSelfReadAllTv"
+            android:background="@drawable/ripple_basal_white"
+            android:padding="@dimen/dp_8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_16"
+            android:text="@string/message_read_all"/>
+    </androidx.appcompat.widget.Toolbar>
+    <com.xuehai.launcher.common.widget.refresh.PullToRefreshView
+        android:id="@+id/messageNotificationSelfRefreshView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/messageNotificationSelfToolbar">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/messageNotificationSelfRv"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.xuehai.launcher.common.widget.refresh.PullToRefreshView>
+</androidx.constraintlayout.widget.ConstraintLayout>

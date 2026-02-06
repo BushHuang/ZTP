@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/sp_22"
+    android:textColor="@color/taskrewardstu_color_item_quality_select_range"
+    android:ellipsize="end"
+    android:gravity="center"
+    android:id="@+id/tv_name"
+    android:background="@drawable/taskrewardstu_bg_item_quality_select_range"
+    android:paddingLeft="@dimen/dp_4"
+    android:paddingRight="@dimen/dp_4"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_56"
+    android:text="课内(部编)"
+    android:singleLine="true"/>

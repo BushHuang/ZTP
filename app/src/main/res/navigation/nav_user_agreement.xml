@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" app:startDestination="@+id/user_agreement_dest">
+    <fragment
+        android:label="@string/user_look_protocol"
+        android:name="com.xuehai.launcher.user.protocol.UserAgreementListFragment"
+        android:id="@+id/user_agreement_dest"/>
+</navigation>

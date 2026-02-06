@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toolbar"
+    android:tag="layout/include_toolbar_white_0"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintRight_toRightOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    style="@style/Toolbar.Light">
+    <TextView
+        android:id="@+id/tvTitle"
+        style="@style/toolbar_title"/>
+</androidx.appcompat.widget.Toolbar>

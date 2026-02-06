@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/llRootView"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_72"
+    android:paddingStart="@dimen/dp_68"
+    android:paddingEnd="@dimen/dp_24">
+    <com.xh.module.taskrewardstu.widget.FontTextView
+        android:textSize="@dimen/sp_22"
+        android:textColor="@color/taskrewardstu_black_trans_40"
+        android:ellipsize="end"
+        android:id="@+id/item_tv_task_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:layout_weight="1"
+        android:layout_marginEnd="@dimen/dp_8"
+        app:typefaceMode="sans_regular"/>
+    <ImageView
+        android:id="@+id/item_iv_star"
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginLeft="@dimen/dp_80"
+        android:src="@mipmap/taskrewardstu_ic_general_star_parents_middle"
+        android:layout_marginEnd="@dimen/dp_8"/>
+    <com.xh.module.taskrewardstu.widget.FontTextView
+        android:textSize="@dimen/sp_20"
+        android:textColor="@color/libcommon_color_40_000000"
+        android:gravity="center"
+        android:id="@+id/item_star_num"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        app:typefaceMode="din_medium"/>
+    <ImageView
+        android:id="@+id/iv_state"
+        android:layout_width="@dimen/dp_28"
+        android:layout_height="@dimen/dp_28"
+        android:layout_marginLeft="@dimen/dp_186"
+        android:src="@drawable/taskrewardstu_icon_radio_state"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"/>
+</LinearLayout>

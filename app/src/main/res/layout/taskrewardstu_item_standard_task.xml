@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/item_ll_header"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_78"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@+id/item_iv_pic"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="32dp"
+            android:layout_marginStart="@dimen/dp_24"/>
+        <com.xh.module.taskrewardstu.widget.FontTextView
+            android:textSize="@dimen/sp_22"
+            android:textColor="@color/taskrewardstu_color_333333"
+            android:gravity="center_vertical"
+            android:id="@+id/item_category_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="@string/taskrewardstu_my_task"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/dp_12"
+            app:typefaceMode="sans_medium"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycle_view_category_task"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"
+        android:layout_marginStart="@dimen/dp_24"
+        android:layout_marginEnd="@dimen/dp_24"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/item_ll_header"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

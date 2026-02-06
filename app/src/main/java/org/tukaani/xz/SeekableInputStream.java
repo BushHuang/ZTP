@@ -1,0 +1,30 @@
+package org.tukaani.xz;
+
+import java.io.IOException;
+import java.io.InputStream;
+
+public abstract class SeekableInputStream extends InputStream {
+    public abstract long length() throws IOException;
+
+    public abstract long position() throws IOException;
+
+    public abstract void seek(long j) throws IOException;
+
+    @Override
+    public long skip(long j) throws IOException {
+        if (j <= 0) {
+            return 0L;
+        }
+        long length = length();
+        long jPosition = position();
+        if (jPosition >= length) {
+            return 0L;
+        }
+        long j2 = length - jPosition;
+        if (j2 < j) {
+            j = j2;
+        }
+        seek(jPosition + j);
+        return j;
+    }
+}

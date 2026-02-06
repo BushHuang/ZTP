@@ -1,0 +1,26 @@
+package org.bouncycastle.asn1;
+
+import java.io.IOException;
+
+public class DERExternalParser implements DEREncodable {
+    private ASN1StreamParser _parser;
+
+    public DERExternalParser(ASN1StreamParser aSN1StreamParser) {
+        this._parser = aSN1StreamParser;
+    }
+
+    @Override
+    public DERObject getDERObject() {
+        try {
+            return new DERExternal(this._parser.readVector());
+        } catch (IOException e) {
+            throw new ASN1ParsingException("unable to get DER object", e);
+        } catch (IllegalArgumentException e2) {
+            throw new ASN1ParsingException("unable to get DER object", e2);
+        }
+    }
+
+    public DEREncodable readObject() throws IOException {
+        return this._parser.readObject();
+    }
+}

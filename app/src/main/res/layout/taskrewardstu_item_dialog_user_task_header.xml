@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/item_ll_header"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/line"
+        android:background="@color/taskrewardstu_000000_06"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginLeft="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginRight="@dimen/dp_24"
+        android:layout_marginBottom="@dimen/dp_24"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_80">
+        <ImageView
+            android:id="@+id/item_iv_pic"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="32dp"
+            android:layout_marginStart="@dimen/dp_24"/>
+        <com.xh.module.taskrewardstu.widget.FontTextView
+            android:textSize="@dimen/sp_22"
+            android:textColor="@color/taskrewardstu_color_333333"
+            android:gravity="center"
+            android:id="@+id/item_category_name"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/taskrewardstu_my_task"
+            android:layout_marginStart="@dimen/dp_12"
+            app:typefaceMode="sans_medium"/>
+    </LinearLayout>
+</LinearLayout>

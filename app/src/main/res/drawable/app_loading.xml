@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="100dp"
+    android:width="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <group
+        android:name="pointGroup"
+        android:pivotX="50"
+        android:pivotY="50"
+        android:rotation="0">
+        <path
+            android:name="loading"
+            android:pathData="M50,14 A36,36 50,14 1 14,50"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"/>
+    </group>
+</vector>

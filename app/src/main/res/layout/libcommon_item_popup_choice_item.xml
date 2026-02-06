@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/libcommon_ripple_bg_popup_choice_item"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_56">
+    <TextView
+        android:textSize="@dimen/sp_18"
+        android:textColor="@color/libcommon_color_80_000000"
+        android:gravity="center"
+        android:id="@+id/tv_name"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/line1"
+        style="@style/libcommon_line"/>
+</FrameLayout>

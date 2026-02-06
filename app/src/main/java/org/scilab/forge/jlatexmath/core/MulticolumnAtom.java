@@ -1,0 +1,94 @@
+package org.scilab.forge.jlatexmath.core;
+
+public class MulticolumnAtom extends Atom {
+    protected int afterVlines;
+    protected int align;
+    protected int beforeVlines;
+    protected int col;
+    protected Atom cols;
+    protected int n;
+    protected int row;
+    protected float w = 0.0f;
+
+    public MulticolumnAtom(int i, String str, Atom atom) {
+        this.n = i < 1 ? 1 : i;
+        this.cols = atom;
+        this.align = parseAlign(str);
+    }
+
+    private int parseAlign(String str) {
+        int length = str.length();
+        int i = 0;
+        int i2 = 2;
+        boolean z = true;
+        while (i < length) {
+            char cCharAt = str.charAt(i);
+            if (cCharAt == 'c') {
+                i2 = 2;
+            } else if (cCharAt == 'l') {
+                i2 = 0;
+            } else if (cCharAt != 'r') {
+                if (cCharAt == '|') {
+                    if (z) {
+                        this.beforeVlines = 1;
+                    } else {
+                        this.afterVlines = 1;
+                    }
+                    while (true) {
+                        i++;
+                        if (i >= length) {
+                            break;
+                        }
+                        if (str.charAt(i) != '|') {
+                            i--;
+                            break;
+                        }
+                        if (z) {
+                            this.beforeVlines++;
+                        } else {
+                            this.afterVlines++;
+                        }
+                    }
+                }
+                i++;
+            } else {
+                i2 = 1;
+            }
+            z = false;
+            i++;
+        }
+        return i2;
+    }
+
+    @Override
+    public Box createBox(TeXEnvironment teXEnvironment) {
+        Box boxCreateBox = this.w == 0.0f ? this.cols.createBox(teXEnvironment) : new HorizontalBox(this.cols.createBox(teXEnvironment), this.w, this.align);
+        boxCreateBox.type = 12;
+        return boxCreateBox;
+    }
+
+    public int getCol() {
+        return this.col;
+    }
+
+    public int getRow() {
+        return this.row;
+    }
+
+    public int getSkipped() {
+        return this.n;
+    }
+
+    public boolean hasRightVline() {
+        return this.afterVlines != 0;
+    }
+
+    public void setRowColumn(int i, int i2) {
+        this.row = i;
+        this.col = i2;
+    }
+
+    public void setWidth(float f) {
+        this.w = f;
+    }
+}

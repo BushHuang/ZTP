@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_64">
+    <TextView
+        android:textSize="@dimen/sp_20"
+        android:textColor="@color/control_class_select"
+        android:layout_gravity="center"
+        android:id="@+id/controlMoreClassTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/controlMoreClassDivider"
+        android:background="@color/split_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"/>
+</FrameLayout>

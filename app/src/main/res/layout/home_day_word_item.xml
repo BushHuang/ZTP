@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/home_day_word_item_0"
+    android:padding="@dimen/app_card_padding"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_148">
+    <com.xuehai.launcher.theme.widgets.TintTextView
+        android:textSize="@dimen/sp_28"
+        android:textColor="#5079a7"
+        android:gravity="start|center_vertical"
+        android:id="@+id/homeDayWordContentTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@+id/homeDayWordFromTv"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        style="@style/Text"/>
+    <com.xuehai.launcher.theme.widgets.TintTextView
+        android:textSize="@dimen/sp_20"
+        android:textColor="#5079a7"
+        android:id="@+id/homeDayWordFromTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/homeDayWordContentTv"
+        style="@style/Text"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

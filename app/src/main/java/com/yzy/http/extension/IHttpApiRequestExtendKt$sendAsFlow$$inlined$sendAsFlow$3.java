@@ -1,0 +1,76 @@
+package com.yzy.http.extension;
+
+import com.yzy.http.ApiRequestHelper;
+import com.yzy.http.callback.IHttpApiRequest;
+import java.lang.reflect.Type;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.flow.FlowCollector;
+
+@Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001\"\u0006\b\u0000\u0010\u0002\u0018\u0001*\b\u0012\u0004\u0012\u0002H\u00020\u0003H\u008a@¨\u0006\u0004"}, d2 = {"<anonymous>", "", "T", "Lkotlinx/coroutines/flow/FlowCollector;", "com/yzy/http/ApiRequestHelper$sendAsFlow$1"}, k = 3, mv = {1, 6, 0}, xi = 176)
+@DebugMetadata(c = "com.yzy.http.ApiRequestHelper$sendAsFlow$1", f = "ApiRequestHelper.kt", i = {}, l = {51, 51}, m = "invokeSuspend", n = {}, s = {})
+public final class IHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3<T> extends SuspendLambda implements Function2<FlowCollector<? super T>, Continuation<? super Unit>, Object> {
+    final IHttpApiRequest $request;
+    final Type $type;
+    private Object L$0;
+    int label;
+
+    public IHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3(IHttpApiRequest iHttpApiRequest, Type type, Continuation continuation) {
+        super(2, continuation);
+        this.$request = iHttpApiRequest;
+        this.$type = type;
+    }
+
+    @Override
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        IHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3 iHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3 = new IHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3(this.$request, this.$type, continuation);
+        iHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3.L$0 = obj;
+        return iHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3;
+    }
+
+    @Override
+    public final Object invoke(FlowCollector<? super T> flowCollector, Continuation<? super Unit> continuation) {
+        return ((IHttpApiRequestExtendKt$sendAsFlow$$inlined$sendAsFlow$3) create(flowCollector, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override
+    public final Object invokeSuspend(Object obj) {
+        FlowCollector flowCollector;
+        Object coroutine_suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i = this.label;
+        if (i == 0) {
+            ResultKt.throwOnFailure(obj);
+            FlowCollector flowCollector2 = (FlowCollector) this.L$0;
+            this.L$0 = flowCollector2;
+            this.label = 1;
+            obj = ApiRequestHelper.INSTANCE.sendAsSuspend(this.$request, this.$type, this);
+            flowCollector = flowCollector2;
+            if (obj == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        } else {
+            if (i != 1) {
+                if (i != 2) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                ResultKt.throwOnFailure(obj);
+                return Unit.INSTANCE;
+            }
+            FlowCollector flowCollector3 = (FlowCollector) this.L$0;
+            ResultKt.throwOnFailure(obj);
+            flowCollector = flowCollector3;
+        }
+        this.L$0 = null;
+        this.label = 2;
+        if (flowCollector.emit(obj, this) == coroutine_suspended) {
+            return coroutine_suspended;
+        }
+        return Unit.INSTANCE;
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/color_white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar.Light">
+        <TextView
+            android:id="@+id/tvTitle"
+            android:text="@string/title_edit_personal_application"
+            style="@style/toolbar_title"/>
+    </androidx.appcompat.widget.Toolbar>
+    <View
+        android:background="@color/split_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rlEditApplication"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

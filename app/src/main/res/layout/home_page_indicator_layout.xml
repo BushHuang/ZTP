@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<View xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/home_page_indicator_light"
+    android:layout_width="@dimen/home_indicator_height"
+    android:layout_height="@dimen/home_indicator_width"
+    android:backgroundTint="?attr/mIndicatorColor"/>

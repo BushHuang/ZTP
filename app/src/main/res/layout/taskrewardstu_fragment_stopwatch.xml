@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+        android:textSize="@dimen/sp_80"
+        android:textColor="@color/taskrewardstu_000000_80"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_112"
+        android:layout_marginTop="@dimen/dp_110"
+        android:text="00:00:00"
+        android:transitionName="@string/taskrewardstu_stopwatch"
+        app:typefaceMode="sans_medium"/>
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_width="@dimen/dp_162"
+        android:layout_height="@dimen/dp_58"
+        android:layout_marginBottom="@dimen/dp_48"
+        app:cardCornerRadius="@dimen/dp_28"
+        app:cardElevation="0dp">
+        <FrameLayout
+            android:background="@drawable/taskrewardstu_stroke_3091f2_corner32"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+                android:textSize="@dimen/sp_22"
+                android:textColor="@color/taskrewardstu_3091F2"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:id="@+id/tv_start"
+                android:background="?attr/selectableItemBackground"
+                android:layout_width="@dimen/dp_160"
+                android:layout_height="@dimen/dp_56"
+                android:text="@string/taskrewardstu_start"/>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

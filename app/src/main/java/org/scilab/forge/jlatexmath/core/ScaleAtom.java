@@ -1,0 +1,29 @@
+package org.scilab.forge.jlatexmath.core;
+
+public class ScaleAtom extends Atom {
+    protected Atom base;
+    private double xscl;
+    private double yscl;
+
+    public ScaleAtom(Atom atom, double d, double d2) {
+        this.type = atom.type;
+        this.base = atom;
+        this.xscl = d;
+        this.yscl = d2;
+    }
+
+    @Override
+    public Box createBox(TeXEnvironment teXEnvironment) {
+        return new ScaleBox(this.base.createBox(teXEnvironment), this.xscl, this.yscl);
+    }
+
+    @Override
+    public int getLeftType() {
+        return this.base.getLeftType();
+    }
+
+    @Override
+    public int getRightType() {
+        return this.base.getRightType();
+    }
+}

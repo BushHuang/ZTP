@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_card_content_spacing">18dp</dimen>
+    <dimen name="app_card_height">134dp</dimen>
+    <dimen name="app_card_icon_shade_size">76dp</dimen>
+    <dimen name="app_card_icon_shade_size_1x2">102dp</dimen>
+    <dimen name="app_card_icon_size">54dp</dimen>
+    <dimen name="app_card_icon_size_1x2">72dp</dimen>
+    <dimen name="app_card_message_point_text_size">14sp</dimen>
+    <dimen name="app_card_padding">10dp</dimen>
+</resources>

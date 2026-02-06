@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/sp_26"
+    android:textColor="@color/black_dark"
+    android:gravity="center"
+    android:id="@+id/tvPreview"
+    android:background="@drawable/bg_handwriting_preview"
+    android:layout_width="@dimen/dp_48"
+    android:layout_height="@dimen/dp_48"
+    android:layout_marginLeft="@dimen/dp_7"
+    android:layout_marginRight="@dimen/dp_7"/>

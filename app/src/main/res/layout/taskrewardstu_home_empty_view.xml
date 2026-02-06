@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/empty"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_408">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_56"
+        android:src="@mipmap/taskrewardstu_empty_nothing_img"
+        android:layout_centerHorizontal="true"/>
+    <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+        android:textSize="@dimen/sp_24"
+        android:textColor="@color/taskrewardstu_333333"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_262"
+        android:text="@string/taskrewardstu_no_task"
+        android:layout_centerHorizontal="true"
+        app:typefaceMode="sans_regular"/>
+    <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+        android:textSize="@dimen/sp_18"
+        android:textColor="@color/taskrewardstu_000000_40"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_298"
+        android:text="@string/taskrewardstu_start_task"
+        android:layout_centerHorizontal="true"
+        app:typefaceMode="sans_regular"/>
+</RelativeLayout>

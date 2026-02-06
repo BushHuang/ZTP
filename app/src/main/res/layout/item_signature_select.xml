@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_48"
+    android:layout_height="@dimen/dp_48">
+    <TextView
+        android:textSize="@dimen/sp_26"
+        android:textColor="@color/text_color_select"
+        android:gravity="center"
+        android:id="@+id/tvSelect"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"/>
+    <View
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/tagSelect"
+        android:background="@drawable/tag_color_select"
+        android:layout_width="@dimen/dp_12"
+        android:layout_height="@dimen/dp_3"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/iv_tips"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/tips_icon"/>
+</FrameLayout>

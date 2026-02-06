@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="480dp"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:textSize="20sp"
+            android:textColor="@color/taskrewardstu_000000_80"
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="40dp"
+            android:text="此任务为周期任务，请选择删除范围"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <ImageView
+            android:id="@+id/ivClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:src="@mipmap/taskrewardstu_ic_general_close"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <RadioGroup
+            android:id="@+id/rg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle">
+            <RadioButton
+                android:textSize="22sp"
+                android:textColor="@color/taskrewardstu_000000_80"
+                android:id="@+id/rbOnly"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:button="@drawable/taskrewardstu_icon_radio_state"
+                android:text=" 仅本次"
+                android:drawablePadding="17dp"/>
+            <RadioButton
+                android:textSize="22sp"
+                android:textColor="@color/taskrewardstu_000000_80"
+                android:id="@+id/rbAll"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:button="@drawable/taskrewardstu_icon_radio_state"
+                android:text=" 所有后续任务"
+                android:drawablePadding="17dp"/>
+        </RadioGroup>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

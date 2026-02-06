@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.xuehai.launcher.common.widget.WidthFitSquareLayout
+        android:id="@+id/flSelectBackground"
+        android:background="@drawable/bg_handwriting"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp_8"
+        android:layout_marginRight="@dimen/dp_8">
+        <com.wwengine.hw.SelfAbsoluteLayout
+            android:id="@+id/salHandwriting"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.xuehai.launcher.common.widget.WidthFitSquareLayout>
+    <TextView
+        android:textSize="@dimen/sp_16"
+        android:textColor="@color/subject_color"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/tvRewriting"
+        android:paddingLeft="@dimen/dp_5"
+        android:paddingRight="@dimen/dp_5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_4"
+        android:text="@string/user_rewriting"/>
+</LinearLayout>

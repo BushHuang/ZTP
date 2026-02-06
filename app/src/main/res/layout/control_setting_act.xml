@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/background_grey"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/controlSettingToolbar"
+        style="@style/Toolbar.Light">
+        <TextView
+            android:text="@string/control_more_setting"
+            style="@style/toolbar_title"/>
+    </androidx.appcompat.widget.Toolbar>
+    <TextView
+        android:textSize="@dimen/sp_24"
+        android:textColor="#333333"
+        android:background="@color/white"
+        android:paddingLeft="@dimen/dp_24"
+        android:paddingTop="@dimen/dp_40"
+        android:paddingBottom="@dimen/dp_24"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/control_model_title"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@+id/controlSettingModeList"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

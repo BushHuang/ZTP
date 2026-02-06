@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.xh.module.taskrewardstu.widget.clock.WatchBoardView
+        android:id="@+id/wbv"
+        android:layout_width="@dimen/dp_376"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_16"
+        app:handleFull="true"
+        app:hourPointer="@mipmap/taskrewardstu_ic_clock_hours"
+        app:hourPointerOffsetRate="1.284"
+        app:invalidateTime="200"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:minutePointer="@mipmap/taskrewardstu_ic_clock_minutes"
+        app:minutePointerOffsetRate="0.9351"
+        app:secondPointer="@mipmap/taskrewardstu_ic_clock_seconds"
+        app:secondPointerOffsetRate="0.6935"
+        app:watchBoard="@mipmap/taskrewardstu_ic_general_clock"/>
+    <com.xh.module.taskrewardstu.widget.clock.ClockTextView
+        android:textSize="@dimen/sp_80"
+        android:textColor="@color/taskrewardstu_000000_80"
+        android:gravity="center"
+        android:id="@+id/ctv"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_148"
+        android:minHeight="@dimen/dp_112"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typefaceMode="sans_medium"/>
+    <ImageView
+        android:id="@+id/iv_full"
+        android:background="?attr/selectableItemBackground"
+        android:padding="@dimen/dp_24"
+        android:layout_width="@dimen/dp_72"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_13"
+        android:src="@mipmap/taskrewardstu_ic_home_fullscreen"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

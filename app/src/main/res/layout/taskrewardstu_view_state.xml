@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/llEmpty"
+    android:background="@color/color_white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/taskrewardstu_empty_nothing_img"/>
+    <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+        android:textSize="@dimen/sp_24"
+        android:textColor="@color/libcommon_color_80_000000"
+        android:gravity="center"
+        android:id="@+id/tvEmptyTips"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_32"
+        android:text="暂无常用任务"
+        app:typefaceMode="sans_regular"/>
+</LinearLayout>

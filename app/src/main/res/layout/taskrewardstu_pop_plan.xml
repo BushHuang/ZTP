@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/dp_270"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="@dimen/dp_8">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/taskrewardstu_333333"
+        android:paddingLeft="@dimen/dp_16"
+        android:paddingTop="@dimen/dp_24"
+        android:paddingRight="@dimen/dp_8"
+        android:paddingBottom="@dimen/dp_24"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.xh.module.taskrewardstu.widget.FontAdjustTextView
+            android:textSize="@dimen/sp_20"
+            android:textColor="@color/color_white"
+            android:paddingBottom="@dimen/dp_4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="完成要求"
+            app:typefaceMode="sans_bold"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

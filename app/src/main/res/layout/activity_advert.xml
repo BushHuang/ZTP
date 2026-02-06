@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.xuehai.launcher.component.webview.WebViewStub
+        android:id="@+id/advert_web_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <TextView
+        android:textSize="@dimen/sp_22"
+        android:textColor="@color/white"
+        android:layout_gravity="end"
+        android:id="@+id/advert_exit_tv"
+        android:paddingLeft="@dimen/dp_24"
+        android:paddingTop="@dimen/dp_16"
+        android:paddingRight="@dimen/dp_24"
+        android:paddingBottom="@dimen/dp_16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/close"/>
+</FrameLayout>
